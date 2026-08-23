@@ -1,0 +1,3 @@
+pyats[library]
+netmiko
+dotenv
