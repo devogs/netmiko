@@ -1,0 +1,8 @@
+---
+tenant: devogs
+device_role: core
+platform: ios-xe
+device_type: iol
+
+site: gravelines
+location: ns3178931

@@ -1,3 +1,5 @@
 pyats[library]
 netmiko
 dotenv
+pyaml
+pynetbox
